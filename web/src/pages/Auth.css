@@ -1,0 +1,8 @@
+.auth-page{ display:flex; align-items:center; justify-content:center; padding:2rem }
+.auth-card{ width:420px; background:var(--card); border:1px solid var(--border); padding:1.25rem; border-radius:8px }
+.auth-header{ margin-bottom:0.5rem }
+.auth-form label{ display:block; margin-bottom:0.75rem }
+.auth-form input{ width:100%; padding:0.5rem; border:1px solid var(--border); border-radius:6px }
+.actions{ margin-top:0.75rem }
+.btn-primary{ background:var(--accent); color:#fff; padding:0.45rem 0.75rem; border-radius:6px; border:none }
+.link{ color:var(--accent); text-decoration:none }

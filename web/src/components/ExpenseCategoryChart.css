@@ -1,0 +1,8 @@
+.category-chart{ padding:0.75rem; margin-top:12px }
+.category-chart h4{ margin:0 0 8px 0 }
+.bar-row{ display:flex; align-items:center; gap:8px; margin-bottom:8px }
+.label{ width:110px; font-size:0.95rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.bar-wrap{ flex:1; background:var(--bg); border-radius:8px; padding:4px }
+.bar{ height:12px; background:linear-gradient(90deg,#60a5fa,#2563eb); border-radius:8px }
+.value{ width:64px; text-align:right; font-weight:600 }
+.no-data{ color:var(--muted); padding:0.5rem }

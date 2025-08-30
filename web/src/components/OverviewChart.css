@@ -1,0 +1,9 @@
+.overview-empty{ background:#fff; border-radius:10px; padding:28px; border:1px solid #eef2f7; display:flex; align-items:center; justify-content:center; min-height:180px; }
+.overview-empty-inner{ text-align:center; color:#64748b }
+.overview-empty-title{ font-weight:700; font-size:16px; color:#0f172a; margin-bottom:6px }
+.overview-empty-desc{ font-size:13px }
+
+.overview-chart{ background:#fff; border-radius:10px; padding:12px; border:1px solid #eef2f7 }
+.overview-svg{ width:100%; height:180px; display:block }
+.overview-footer{ display:flex; justify-content:flex-end; padding-top:8px }
+.overview-legend{ font-size:13px; color:#0f172a }

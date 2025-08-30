@@ -1,0 +1,13 @@
+.expense-chart { padding: 0.8rem; }
+.chart-header{ display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:nowrap }
+.chart-header h3{ margin:0; font-size:1rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:60% }
+.chart-controls{ display:flex; gap:0.35rem; align-items:center; flex-shrink:0; white-space:nowrap }
+.chart-controls button{ margin-left:0 }
+.no-data{ color:var(--muted); padding:1rem }
+svg { overflow: visible }
+.grid-row line{ stroke: #eef2ff; }
+.y-label{ font-size:11px; fill: #6b7280; text-anchor:end }
+.x-label{ font-size:11px; fill:#374151; text-anchor:middle }
+.chart-tooltip{ position: absolute; transform: translate(-50%, -100%); background: #111827; color:#fff; padding:0.4rem 0.55rem; border-radius:6px; pointer-events:none; font-size:0.85rem; box-shadow:0 6px 18px rgba(15,23,42,0.18) }
+.tt-value{ font-weight:700 }
+.tt-date{ font-size:0.8rem; color:rgba(255,255,255,0.85) }

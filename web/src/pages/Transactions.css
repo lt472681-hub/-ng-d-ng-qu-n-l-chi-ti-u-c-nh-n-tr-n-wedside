@@ -1,0 +1,16 @@
+/* Transactions page styles */
+.transactions-card { background:#fff; border-radius:12px; padding:14px; border:1px solid #eef2f7; box-shadow:0 10px 30px rgba(15,23,42,0.04); }
+.transactions-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.transactions-title { font-weight:700; color:#0f172a; }
+.btn-add { background:linear-gradient(180deg,#2563eb,#1e40af); color:#fff; padding:8px 12px; border-radius:10px; border:none; cursor:pointer; }
+.transactions-body { overflow-x:auto; }
+
+/* Modal */
+.tx-modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center; z-index:60; padding:20px; }
+.tx-modal { width:100%; max-width:520px; background:#fff; border-radius:12px; padding:18px; box-shadow:0 12px 40px rgba(15,23,42,0.18); }
+.tx-title { margin:0 0 8px 0; }
+.tx-form label { display:block; margin-bottom:8px; font-size:0.95rem; color:#334155; }
+.tx-input { width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e6e9ee; margin-top:6px; }
+.tx-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:10px; }
+.tx-btn-cancel { background:#f3f4f6; color:#111827; padding:8px 12px; border-radius:8px; border:none; }
+.tx-btn-save { background:linear-gradient(180deg,#2563eb,#1e40af); color:#fff; padding:8px 12px; border-radius:8px; border:none; }

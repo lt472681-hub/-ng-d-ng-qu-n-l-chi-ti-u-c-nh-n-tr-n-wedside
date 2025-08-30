@@ -1,0 +1,68 @@
+/* Categories page styles */
+.categories-page {
+  background: #f7fafc;
+  min-height: 100vh;
+  padding: 24px 12px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: transparent;
+}
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+.btn-add {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  background: linear-gradient(180deg,#2563eb,#1e40af);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(30,64,175,0.12);
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+.btn-add:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(30,64,175,0.16); }
+
+/* Table container adjustments (keep CategoryList's markup) */
+.container .bg-white {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e6e9ee;
+}
+
+table.w-full { width: 100%; border-collapse: collapse; }
+thead.bg-gray-100 { background: #f3f4f6; }
+th { text-align: left; padding: 14px; font-size: 0.9rem; color: #374151; }
+td { padding: 12px; vertical-align: middle; }
+tr.border-b { border-bottom: 1px solid #eef2f7; }
+tr:hover { background: #fbfdff; }
+
+.px-3.py-1.text-sm { font-size: 0.85rem; }
+
+/* Tag colors (reuse classes from CategoryList) */
+.bg-red-100 { background:#fee2e2; }
+.text-red-800 { color:#991b1b; }
+.bg-green-100 { background:#dcfce7; }
+.text-green-800 { color:#065f46; }
+
+/* Action buttons */
+.flex.justify-center.items-center.gap-4 button { background: transparent; border: none; cursor: pointer; }
+
+@media (max-width: 640px) {
+  .title { font-size: 1.25rem; }
+  .btn-add { padding: 8px 10px; }
+  th, td { padding: 10px; }
+}
